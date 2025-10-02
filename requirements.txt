@@ -1,0 +1,8 @@
+langchain-experimental
+ibm-watsonx-orchestrate
+python-math
+langchain-community
+duckduckgo-search
+yfinance
+PyGithub
+ddgs
